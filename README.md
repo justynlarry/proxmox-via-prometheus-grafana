@@ -58,9 +58,9 @@ pve-exporter	    Gathers Proxmox API data from one cluster node
 
 # My Automation Scripts Repository Contains:
 The repository below contains scripts that may be helpful:
-https://github.com/jlarry77/automation_scripts
-- Docker/Containerd Install Script:  https://github.com/jlarry77/automation_scripts/tree/main/docker-containerd-install
-- A Prometheus Monitor Script - Automates the deployment of a Prometheus Node Exporter container using Docker Compose: https://github.com/jlarry77/automation_scripts/tree/main/prometheus-monitor
+https://github.com/justynlarry/automation_scripts
+- Docker/Containerd Install Script:  https://github.com/justynlarry/automation_scripts/tree/main/docker-containerd-install
+- A Prometheus Monitor Script - Automates the deployment of a Prometheus Node Exporter container using Docker Compose: https://github.com/justynlarry/automation_scripts/tree/main/prometheus-monitor
 
 
 # Setup Instructions
